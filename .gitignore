@@ -20,6 +20,9 @@ dist-ssr
 .qodo
 .trae
 
+# Vercel local project link
+.vercel
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json

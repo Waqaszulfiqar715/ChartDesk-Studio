@@ -1,7 +1,6 @@
-# Local caches and scaffolding not required to serve the static site
+# Local tooling not required to serve the static site
 .pnpm-store
 .pnpm-cache
 node_modules
-src
 *.log
 server.js
