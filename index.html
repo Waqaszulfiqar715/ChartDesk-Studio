@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ChartDesk Studio — Charting &amp; Backtesting Data Workspace for Research</title>
+    <meta
+      name="description"
+      content="ChartDesk Studio is an informational and educational charting and backtesting data workspace by Waincetel LLC. Organize chart layouts, datasets, and research notes in one repeatable workflow."
+    />
+    <meta name="theme-color" content="#070a0f" />
+    <link rel="canonical" href="https://chartdeskstudio.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="ChartDesk Studio" />
+    <meta property="og:title" content="ChartDesk Studio — Charting &amp; Backtesting Data Workspace" />
+    <meta
+      property="og:description"
+      content="An informational and educational software workspace for organizing chart layouts, datasets, and analysis notes. Published by Waincetel LLC."
+    />
+    <meta property="og:url" content="https://chartdeskstudio.com/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+    />
+    <link rel="stylesheet" href="/assets/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- Icon sprite -->
+    <svg width="0" height="0" aria-hidden="true" focusable="false" style="position: absolute">
+      <symbol id="i-activity" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2" /></symbol>
+      <symbol id="i-arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></symbol>
+      <symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></symbol>
+      <symbol id="i-minus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14" /></symbol>
+      <symbol id="i-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6" /></symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="6" y2="6" /><line x1="4" x2="20" y1="12" y2="12" /><line x1="4" x2="20" y1="18" y2="18" /></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2" /><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /></symbol>
+      <symbol id="i-map-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /><circle cx="12" cy="10" r="3" /></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" /><polyline points="12 6 12 12 16 14" /></symbol>
+      <symbol id="i-building" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z" /><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2" /><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2" /><path d="M10 6h4" /><path d="M10 10h4" /><path d="M10 14h4" /><path d="M10 18h4" /></symbol>
+      <symbol id="i-life-buoy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" /><path d="m4.93 4.93 4.24 4.24" /><path d="m14.83 9.17 4.24-4.24" /><path d="m14.83 14.83 4.24 4.24" /><path d="m9.17 14.83-4.24 4.24" /><circle cx="12" cy="12" r="4" /></symbol>
+      <symbol id="i-send" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z" /><path d="m21.854 2.147-10.94 10.939" /></symbol>
+      <symbol id="i-alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" /><line x1="12" x2="12" y1="8" y2="12" /><line x1="12" x2="12.01" y1="16" y2="16" /></symbol>
+      <symbol id="i-layout-grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect width="7" height="7" x="3" y="3" rx="1" /><rect width="7" height="7" x="14" y="3" rx="1" /><rect width="7" height="7" x="14" y="14" rx="1" /><rect width="7" height="7" x="3" y="14" rx="1" /></symbol>
+      <symbol id="i-database" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3" /><path d="M3 5v14a9 3 0 0 0 18 0V5" /><path d="M3 12a9 3 0 0 0 18 0" /></symbol>
+      <symbol id="i-layers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z" /><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65" /><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65" /></symbol>
+      <symbol id="i-notebook" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h4" /><path d="M2 10h4" /><path d="M2 14h4" /><path d="M2 18h4" /><rect width="16" height="20" x="4" y="2" rx="2" /><path d="M16 2v20" /></symbol>
+      <symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /><polyline points="7 10 12 15 17 10" /><line x1="12" x2="12" y1="15" y2="3" /></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /><path d="m9 12 2 2 4-4" /></symbol>
+    </svg>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="/" aria-label="ChartDesk Studio home">
+          <span class="logo-mark">
+            <svg class="icon-sm" aria-hidden="true"><use href="#i-activity" /></svg>
+            <span class="logo-dot" aria-hidden="true"></span>
+          </span>
+          <span class="logo-text">
+            <span class="logo-name">ChartDesk</span>
+            <span class="logo-sub">Studio</span>
+          </span>
+        </a>
+
+        <nav class="nav-desktop" aria-label="Primary">
+          <a class="nav-link is-active" href="/">Home</a>
+          <a class="nav-link" href="/pricing">Pricing</a>
+          <a class="nav-link" href="/contact">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <a class="btn btn-primary btn-sm" href="/pricing">Get started</a>
+        </div>
+
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+          <svg class="icon icon-menu" aria-hidden="true"><use href="#i-menu" /></svg>
+          <svg class="icon icon-close" aria-hidden="true"><use href="#i-x" /></svg>
+        </button>
+      </div>
+
+      <div class="nav-mobile" id="mobile-nav" hidden>
+        <nav aria-label="Mobile">
+          <a href="/">Home</a>
+          <a href="/pricing">Pricing</a>
+          <a href="/contact">Contact</a>
+          <a class="btn btn-primary btn-block" href="/pricing">Get started</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- Hero -->
+      <section class="hero">
+        <div class="container">
+          <div class="hero-grid">
+            <div class="animate-up">
+              <span class="badge"><span class="dot"></span> Informational &amp; educational software</span>
+              <h1>
+                Organize your charting research.
+                <span class="gradient">Rebuild any analysis in seconds.</span>
+              </h1>
+              <p class="lede">
+                ChartDesk Studio is a charting and backtesting data workspace that keeps
+                your chart layouts, datasets, and analysis notes in one organized place —
+                so your workflow stays consistent and repeatable.
+              </p>
+              <div class="hero-actions">
+                <a class="btn btn-primary btn-lg" href="/pricing">
+                  Get started
+                  <svg class="icon" aria-hidden="true"><use href="#i-arrow-right" /></svg>
+                </a>
+                <a class="btn btn-secondary btn-lg" href="/pricing">View pricing</a>
+              </div>
+              <p class="hero-note">Have a question first? <a href="/contact">Contact support</a>.</p>
+              <ul class="trust-list">
+                <li>Local-first storage</li>
+                <li>No login wall</li>
+                <li>Paddle-secured checkout</li>
+              </ul>
+            </div>
+
+            <div class="animate-up delay">
+              <div class="mock" role="img" aria-label="Illustration of the ChartDesk Studio workspace with chart layers, a normalized dataset chart, and workspace statistics">
+                <div class="mock-top">
+                  <div class="mock-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                  <span class="mock-cap">layout · session-04</span>
+                  <span class="mock-live">● live</span>
+                </div>
+                <div class="mock-body">
+                  <aside class="mock-layers" aria-hidden="true">
+                    <div class="mock-layer active">Price series</div>
+                    <div class="mock-layer">Volume</div>
+                    <div class="mock-layer">Notes / labels</div>
+                    <div class="mock-layer">Backtest journal</div>
+                  </aside>
+                  <div class="mock-chart">
+                    <div class="mock-chart-top"><span>dataset · normalized</span><strong>241 samples</strong></div>
+                    <div class="mock-bars" aria-hidden="true">
+                      <span style="height: 34%; animation-delay: 0ms"></span>
+                      <span style="height: 52%; animation-delay: 45ms"></span>
+                      <span style="height: 41%; animation-delay: 90ms"></span>
+                      <span style="height: 68%; animation-delay: 135ms"></span>
+                      <span style="height: 58%; animation-delay: 180ms"></span>
+                      <span style="height: 79%; animation-delay: 225ms"></span>
+                      <span style="height: 66%; animation-delay: 270ms"></span>
+                      <span style="height: 88%; animation-delay: 315ms"></span>
+                      <span style="height: 74%; animation-delay: 360ms"></span>
+                      <span style="height: 95%; animation-delay: 405ms"></span>
+                      <span style="height: 82%; animation-delay: 450ms"></span>
+                      <span style="height: 70%; animation-delay: 495ms"></span>
+                    </div>
+                    <div class="mock-axis" aria-hidden="true"><span>t-11</span><span>t-06</span><span>t-01</span></div>
+                  </div>
+                </div>
+                <div class="mock-stats">
+                  <div class="mock-stat"><p class="mono-label">layouts</p><strong>3 / 5</strong></div>
+                  <div class="mock-stat"><p class="mono-label">imports</p><strong>42</strong></div>
+                  <div class="mock-stat"><p class="mono-label">templates</p><strong>18</strong></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Features -->
+      <section class="section" id="features">
+        <div class="container">
+          <div class="section-head">
+            <p class="eyebrow">What the software does</p>
+            <h2>A focused workspace for structured chart research</h2>
+            <p>
+              Every feature is built around one goal: keeping your charting and
+              backtesting research clean, consistent, and easy to revisit.
+            </p>
+          </div>
+
+          <div class="grid grid-3">
+            <article class="card feature-card">
+              <span class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-layout-grid" /></svg></span>
+              <h3>Custom chart layouts</h3>
+              <p>Compose reusable chart layouts with the panels, ranges, and overlays you prefer, then recall any setup instantly.</p>
+            </article>
+            <article class="card feature-card">
+              <span class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-database" /></svg></span>
+              <h3>Research data organizer</h3>
+              <p>Import, label, and file the datasets behind each study so your research stays searchable and comparable over time.</p>
+            </article>
+            <article class="card feature-card">
+              <span class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-layers" /></svg></span>
+              <h3>Template library</h3>
+              <p>Save layouts, notes, and organization patterns as templates and reuse them across projects with a click.</p>
+            </article>
+            <article class="card feature-card">
+              <span class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-notebook" /></svg></span>
+              <h3>Workflow notes</h3>
+              <p>Attach journal entries and annotations to any layout so the reasoning behind your analysis is never lost.</p>
+            </article>
+            <article class="card feature-card">
+              <span class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-download" /></svg></span>
+              <h3>CSV &amp; PNG export</h3>
+              <p>Export organized data to CSV and chart layouts to PNG for reports, coursework, or documentation.</p>
+            </article>
+            <article class="card feature-card">
+              <span class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-shield" /></svg></span>
+              <h3>Local-first storage</h3>
+              <p>Your layouts, notes, and imported datasets stay on your own device by default — nothing is uploaded unless you choose to.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- How it works -->
+      <section class="section" id="how">
+        <div class="container">
+          <div class="section-head">
+            <p class="eyebrow">How it works</p>
+            <h2>From raw data to a repeatable routine in four steps</h2>
+          </div>
+
+          <ol class="grid grid-4 steps">
+            <li class="step">
+              <span class="step-num">01</span>
+              <h3>Set up your workspace</h3>
+              <p>Create your first local workspace and choose where your layouts and datasets are stored on your machine.</p>
+            </li>
+            <li class="step">
+              <span class="step-num">02</span>
+              <h3>Import &amp; organize data</h3>
+              <p>Bring in the datasets you want to study, label them, and file them into research projects that stay easy to find.</p>
+            </li>
+            <li class="step">
+              <span class="step-num">03</span>
+              <h3>Build reusable layouts</h3>
+              <p>Arrange panels, ranges, and overlays into a chart layout you like, then save it as a template for next time.</p>
+            </li>
+            <li class="step">
+              <span class="step-num">04</span>
+              <h3>Document &amp; export</h3>
+              <p>Add notes to capture your reasoning, and export organized data to CSV or layouts to PNG whenever you need them.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- Positioning -->
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
+            <p class="eyebrow">Honest by design</p>
+            <h2>What ChartDesk Studio is — and isn&rsquo;t</h2>
+            <p>We keep our claims grounded. Here is exactly what you get, and what we deliberately do not do.</p>
+          </div>
+
+          <div class="grid grid-2">
+            <div class="card positioning-card positioning-yes">
+              <h3>
+                <span class="tag"><svg class="icon-sm" aria-hidden="true"><use href="#i-check" /></svg></span>
+                It is
+              </h3>
+              <ul>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg> A charting and data-organizing workspace</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg> A place to store layouts, datasets, and research notes</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg> An informational and educational software tool</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg> Local-first, with exportable CSV and PNG files</li>
+              </ul>
+            </div>
+
+            <div class="card positioning-card positioning-no">
+              <h3>
+                <span class="tag"><svg class="icon-sm" aria-hidden="true"><use href="#i-x" /></svg></span>
+                It is not
+              </h3>
+              <ul>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-x" /></svg> Financial or investment advice</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-x" /></svg> A source of buy/sell signals or recommendations</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-x" /></svg> A brokerage, exchange, or wallet service</li>
+                <li><svg class="icon" aria-hidden="true"><use href="#i-x" /></svg> A promise of profit or guaranteed returns</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="section" id="faq">
+        <div class="container">
+          <div class="section-head">
+            <p class="eyebrow">FAQ</p>
+            <h2>Questions, answered plainly</h2>
+            <p>Clear, honest answers about what the software is — and, importantly, what it is not.</p>
+          </div>
+
+          <div class="faq">
+            <details>
+              <summary>What exactly is ChartDesk Studio? <svg class="chevron" aria-hidden="true"><use href="#i-chevron" /></svg></summary>
+              <div class="answer">ChartDesk Studio is a desktop-style software workspace for building chart layouts, organizing backtesting research data, and reusing analysis templates. It is an informational and educational productivity tool — it helps you keep your own research tidy and repeatable.</div>
+            </details>
+            <details>
+              <summary>Who is ChartDesk Studio for? <svg class="chevron" aria-hidden="true"><use href="#i-chevron" /></svg></summary>
+              <div class="answer">Self-directed learners, students, developers, and data-curious hobbyists who want a clean, organized place to study price data and structure their own chart workflows. No prior tooling experience is required.</div>
+            </details>
+            <details>
+              <summary>Is ChartDesk Studio financial or investment advice? <svg class="chevron" aria-hidden="true"><use href="#i-chevron" /></svg></summary>
+              <div class="answer">No. ChartDesk Studio does not provide financial or investment advice, buy/sell signals, trading recommendations, or any profit guarantees. It does not manage money and does not tell you what to buy or sell. It is software you use to organize data and workflows for your own informational and educational purposes.</div>
+            </details>
+            <details>
+              <summary>Does it connect to a brokerage, exchange, or crypto wallet? <svg class="chevron" aria-hidden="true"><use href="#i-chevron" /></svg></summary>
+              <div class="answer">No. ChartDesk Studio does not connect to brokerages, crypto exchanges, or wallets, and it does not place trades or move funds. You import the data you want to study and keep the results on your own machine.</div>
+            </details>
+            <details>
+              <summary>Do I need an account to browse this website? <svg class="chevron" aria-hidden="true"><use href="#i-chevron" /></svg></summary>
+              <div class="answer">No. Every page on this site — including pricing and all policy pages — is public. There is no login wall and nothing is hidden behind a paywall on this website.</div>
+            </details>
+            <details>
+              <summary>Where is my research data stored? <svg class="chevron" aria-hidden="true"><use href="#i-chevron" /></svg></summary>
+              <div class="answer">ChartDesk Studio is local-first: your layouts, templates, and imported datasets stay on your own device. You can export your work to CSV or PNG at any time, and nothing is uploaded to us by default.</div>
+            </details>
+            <details>
+              <summary>What tools come with the workspace? <svg class="chevron" aria-hidden="true"><use href="#i-chevron" /></svg></summary>
+              <div class="answer">The workspace includes customizable chart layouts, a research organizer for backtesting notes and datasets, a reusable template library, import/export utilities, and workflow notes so your analysis stays consistent from session to session.</div>
+            </details>
+            <details>
+              <summary>How is billing and payment handled? <svg class="chevron" aria-hidden="true"><use href="#i-chevron" /></svg></summary>
+              <div class="answer">Payments are securely processed by Paddle, our Merchant of Record, which handles checkout, receipts, and applicable taxes. You can cancel a subscription at any time, and refunds are covered by our Refund Policy.</div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact callout -->
+      <section class="section" style="padding-top: 0">
+        <div class="container">
+          <div class="callout">
+            <div class="callout-inner">
+              <div>
+                <p class="mono-label" style="margin-bottom: 1rem">Talk to a human</p>
+                <h2>Still deciding, or have a question about a plan?</h2>
+                <p>
+                  Reach our team at Waincetel LLC. We reply within 1&ndash;2 business days.
+                  Prefer email? Write to us directly and we&rsquo;ll get back to you.
+                </p>
+                <a class="mail-link" href="mailto:support@chartdeskstudio.com">
+                  <svg class="icon" aria-hidden="true"><use href="#i-mail" /></svg>
+                  support@chartdeskstudio.com
+                </a>
+              </div>
+              <div class="callout-actions">
+                <a class="btn btn-primary btn-lg" href="/contact">Contact support</a>
+                <a class="btn btn-secondary btn-lg" href="/pricing">View pricing</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-about">
+            <a class="logo" href="/" aria-label="ChartDesk Studio home">
+              <span class="logo-mark">
+                <svg class="icon-sm" aria-hidden="true"><use href="#i-activity" /></svg>
+                <span class="logo-dot" aria-hidden="true"></span>
+              </span>
+              <span class="logo-text">
+                <span class="logo-name">ChartDesk</span>
+                <span class="logo-sub">Studio</span>
+              </span>
+            </a>
+            <p>
+              ChartDesk Studio is a charting &amp; backtesting data workspace for
+              organizing research and building repeatable chart workflows. An
+              informational and educational software tool.
+            </p>
+            <ul class="footer-contact">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-mail" /></svg><a href="mailto:support@chartdeskstudio.com">support@chartdeskstudio.com</a></li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-map-pin" /></svg><span>Waincetel LLC — United States</span></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <p class="mono-label">Product</p>
+            <ul>
+              <li><a href="/pricing">Pricing</a></li>
+              <li><a href="/contact">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <p class="mono-label">Legal</p>
+            <ul>
+              <li><a href="/terms">Terms of Service</a></li>
+              <li><a href="/privacy">Privacy Policy</a></li>
+              <li><a href="/refund-policy">Refund Policy</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; <span data-year>2026</span> Waincetel LLC. All rights reserved.</p>
+          <p class="mono-label">Payments securely processed by Paddle, our Merchant of Record.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="/assets/main.js" defer></script>
+  </body>
+</html>
